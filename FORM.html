@@ -1,0 +1,28 @@
+<!-- Section for the application form -->
+<section id="apply" class="container">
+    <h2>Application Form</h2>
+   
+    <!-- FormSubmit handles the delivery to your email -->
+    <form action="https://submitform.co/maintelhub@gmail.com" method="POST">
+       
+        <!-- Standard inputs (ensure 'name' attributes are unique) -->
+        <input type="text" name="student_name" placeholder="Full Student Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+       
+        <select name="course_interest">
+            <option value="">Select Course</option>
+            <option value="ICT Fundamentals">ICT Fundamentals</option>
+            <option value="Web Design">Web Design</option>
+            <option value="Graphics">Graphics & Multimedia</option>
+            <option value="Microsoft word Suite"> Microsoft Suite</option>
+        </select>
+
+        <!-- Optional: Customize the email subject line -->
+        <input type="hidden" name="_subject" value="New Application for Katrini SS!">
+       
+        <!-- Optional: Disable the "reCAPTCHA" screen after submission -->
+        <input type="hidden" name="_captcha" value="false">
+
+        <button type="submit">Submit Application</button>
+    </form>
+</section>

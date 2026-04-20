@@ -1,0 +1,59 @@
+body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; }
+.container { width: 80%; margin: auto; overflow: hidden; padding: 20px 0; }
+header { background: #35424a; color: #ffffff; padding: 20px 0; border-bottom: #e8491d 3px solid; }
+header h1 span { color: #e8491d; }
+nav ul { list-style: none; float: right; }
+nav li { display: inline; padding: 0 10px; }
+#hero { text-align: center; background: #35424a; color: white; padding: 50px; }
+.school-logo { width: 150px; height: auto; }
+.gallery img { width: 45%; margin: 2%; border-radius: 8px; }
+form input, form select { width: 100%; padding: 10px; margin-bottom: 10px; }
+button { background: #e8491d; color: white; border: none; padding: 10px 20px; cursor: pointer; }
+
+.mega-footer {
+    background-color: #1a1a1a;
+    color: #f1f1f1;
+    padding: 60px 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-section h3, .footer-section h4 {
+    color: #00bcd4; /* Brand color */
+    margin-bottom: 20px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 14px;
+}
